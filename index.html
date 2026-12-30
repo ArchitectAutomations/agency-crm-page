@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Agency CRM</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#E9E4D8">
+<!-- Scripts: this site and the one pinned supabase-js file (checked by its hash, loaded by api.js only when a real connection is needed).
+     Publishing narrows connect-src to the one project address. No inline script or style, no outside fonts, no analytics, no key. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js; style-src 'self'; img-src 'self' data:; connect-src 'self' https://rpuutakaplvvlgehifrk.supabase.co; manifest-src 'self'; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="icons/icon.svg?v=2026-12-25-c10" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/icon-180.png?v=2026-12-25-c10">
+<link rel="manifest" href="manifest.webmanifest?v=2026-12-25-c10">
+<link rel="stylesheet" href="styles.css?v=2026-12-25-c10">
+</head>
+<body>
+
+<p class="ribbon" id="ribbon" hidden><strong>Made-up data.</strong> <span id="ribbon-text"></span></p>
+
+<!-- One message in the middle: sign-in, connection key, no access. Filled by start.js. -->
+<main class="gate" id="gate" hidden></main>
+
+<div class="shell" id="shell" hidden>
+  <button class="skip" id="btn-skip" type="button">Skip the menu</button>
+
+  <nav class="sidebar" aria-label="Main menu"><div class="side-in">
+    <p class="side-brand">Agency CRM</p>
+    <button class="side-item side-find" id="side-find" type="button" aria-haspopup="dialog"><span class="nav-label">Find</span><kbd aria-hidden="true">/</kbd></button>
+    <button class="side-item side-add" id="side-add" type="button" aria-haspopup="dialog"><span class="nav-label">Add a prospect</span><kbd aria-hidden="true">n</kbd></button>
+    <ul class="side-list" id="side-list"></ul>
+    <button class="side-item side-keys" id="side-keys" type="button" aria-haspopup="dialog"><span class="nav-label">Keyboard keys</span><kbd aria-hidden="true">?</kbd></button>
+  </div></nav>
+
+  <div class="main">
+    <header class="topbar">
+      <button class="icon-btn" id="btn-back" type="button" aria-label="Back" hidden></button>
+      <h1 id="title" tabindex="-1"></h1>
+      <div class="top-actions" id="actions"></div>
+      <button class="icon-btn" id="btn-add" type="button" aria-label="Add a prospect" aria-haspopup="dialog"></button>
+      <button class="icon-btn" id="btn-find" type="button" aria-label="Find" aria-haspopup="dialog"></button>
+    </header>
+    <div class="conn" id="conn">
+      <p id="conn-text" role="status"></p>
+      <button class="conn-btn" id="conn-retry" type="button">Try again</button>
+    </div>
+    <main class="view" id="view"></main>
+  </div>
+
+  <nav class="tabbar" aria-label="Main menu">
+    <ul class="tab-list" id="tab-list"></ul>
+  </nav>
+</div>
+
+<div class="toast" id="toast">
+  <p class="toast-more" id="toast-more"></p>
+  <p class="toast-text" id="toast-text"></p>
+  <span id="toast-undo"></span>
+  <button class="toast-btn toast-x" id="toast-x" type="button" aria-label="Close message"></button>
+</div>
+<p class="sr-only" id="say" role="status" aria-live="polite"></p>
+
+<noscript><p class="ribbon">This page needs JavaScript to show your prospects and clients.</p></noscript>
+
+<script src="config.js?v=2026-12-25-c10"></script>
+<script src="lib.js?v=2026-12-25-c10"></script>
+<script src="api.js?v=2026-12-25-c10"></script>
+<script src="ui.js?v=2026-12-25-c10"></script>
+<script src="prospect_tools.js?v=2026-12-25-c10"></script>
+<script src="contacts.js?v=2026-12-25-c10"></script>
+<script src="reminders.js?v=2026-12-25-c10"></script>
+<script src="client_tools.js?v=2026-12-25-c10"></script>
+<script src="onboarding_steps.js?v=2026-12-25-c10"></script>
+<script src="files.js?v=2026-12-25-c10"></script>
+<script src="screens/today.js?v=2026-12-25-c10"></script>
+<script src="screens/calendar.js?v=2026-12-25-c10"></script>
+<script src="screens/prospects.js?v=2026-12-25-c10"></script>
+<script src="screens/prospect.js?v=2026-12-25-c10"></script>
+<script src="screens/clients.js?v=2026-12-25-c10"></script>
+<script src="screens/client.js?v=2026-12-25-c10"></script>
+<script src="screens/brief.js?v=2026-12-25-c10"></script>
+<script src="screens/onboarding.js?v=2026-12-25-c10"></script>
+<script src="screens/more.js?v=2026-12-25-c10"></script>
+<script src="screens/reminders.js?v=2026-12-25-c10"></script>
+<script src="screens/changes.js?v=2026-12-25-c10"></script>
+<script src="screens/downloads.js?v=2026-12-25-c10"></script>
+<script src="screens/dashboard.js?v=2026-12-25-c10"></script>
+<script src="start.js?v=2026-12-25-c10"></script>
+</body>
+</html>

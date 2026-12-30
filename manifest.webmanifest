@@ -1,0 +1,15 @@
+{
+  "name": "Agency CRM",
+  "short_name": "CRM",
+  "description": "Prospects, clients and reminders.",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#F3EEE2",
+  "theme_color": "#E9E4D8",
+  "icons": [
+    { "src": "icons/icon.svg?v=2026-12-25-c10", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icons/icon-180.png?v=2026-12-25-c10", "sizes": "180x180", "type": "image/png", "purpose": "any" }
+  ]
+}
